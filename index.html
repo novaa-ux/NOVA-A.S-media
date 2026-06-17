@@ -496,6 +496,283 @@
             <!-- الجانب الأيسر: الصورة الواحدة المميزة -->
             <div class="about-image-box reveal">
                 <div class="image-border-back"></div>
+                <img src="photo11.jpg.jpeg" alt="Alaa Saed - About Image" class="about-main-image">
+            </div>
+
+        </div>
+    </section>
+        <h2 class="section-title reveal">OUR WORK</h2>
+        <p class="section-subtitle reveal">شاهد الإبداع متجسداً في تصاميمنا السابقة</p>
+
+        <div class="portfolio-grid">
+            <!-- عمل رقم 1 -->
+            <div class="portfolio-item reveal">
+                <img src="photo1.jpg.jpeg" alt="تصميم هوية بصرية">
+                <div class="portfolio-overlay">
+                    <div class="portfolio-info">
+                        <h4>Visual Identity</h4>
+                        <p>تصميم هوية بصرية متكاملة</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- عمل رقم 2 -->
+            <div class="portfolio-item reveal">
+                <img src="photo2.jpg.jpeg" alt="تصميم سوشيال ميديا">
+                <div class="portfolio-overlay">
+                    <div class="portfolio-info">
+                        <h4>Social Media Design</h4>
+                        <p>تصميم بوستات إنستغرام احترافية</p>
+                    </div>
+                </div>
+            </div>
+
+           
+
+            <!-- عمل رقم 4 -->
+            <div class="portfolio-item reveal">
+                <img src="photo4.jpg.jpeg" alt="تصميم شعار">
+                <div class="portfolio-overlay">
+                    <div class="portfolio-info">
+                        <h4>Logo Design</h4>
+                        <p>شعار مبتكر لشركة رائدة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- قسم دعوة للعمل والتواصل السفلي -->
+    <section class="footer-contact" id="contact">
+        <div class="contact-box reveal">
+            <h3>LET'S WORK TOGETHER</h3>
+            <p class="phone-number"><i class="fa-solid fa-phone"></i> 01010916017</p>
+            <div class="footer-social-icons">
+                <a href="https://www.facebook.com/share/14hg4bNdZy6/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook"></i> Facebook</a>
+                <a href="https://www.instagram.com/alowaa_mohmed?igsh=MWE4cDF5ejF3emtyZQ%3D%3D&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://wa.me/201010916017" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- النافذة المنبثقة الذكية للطلب وتجهيز الرسالة -->
+    <div id="contactPopup" class="popup">
+        <div class="popup-box">
+            <span class="close-btn" onclick="closePopup()">&times;</span>
+            <h2>تأكيد طلب الخدمة</h2>
+            <div class="gold-line-small"></div>
+            <p class="popup-desc">لقد اخترت حجز الخدمة التالية:</p>
+            <p class="selected-service-info">
+                <strong id="serviceName"></strong> (<strong id="servicePrice"></strong>)
+            </p>
+            
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="userName" placeholder="اكتب اسمك الكريم هنا..." required>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-comment-dots"></i>
+                <input type="text" id="userDetails" placeholder="أي تفاصيل أو ملاحظات تود إضافتها للطلب؟">
+            </div>
+            <button onclick="sendToWhatsApp()" class="whatsapp-btn">
+                <i class="fab fa-whatsapp"></i> تأكيد وإرسال عبر واتساب
+            </button>
+        </div>
+    </div>
+
+    <!-- تذييل الموقع الفخم -->
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 Alaa Saed. تم التطوير بكل فخامة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>        </div>
+    </header>
+
+    <!-- القسم الرئيسي (Hero Section) -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <div class="brand-monogram">AS</div>
+            <h1 class="main-title">Alaa Saed</h1>
+            <p class="designer-tag">GRAPHIC DESIGNER</p>
+            <div class="divider-gold"></div>
+            <p class="sub-title">نصنع لعلامتك التجارية حضوراً استثنائياً ينبض بالفخامة والاحترافية</p>
+            <a href="#prices" class="cta-giant">استكشف قائمة الأسعار <i class="fa-solid fa-arrow-down"></i></a>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات والأسعار المتكامل -->
+    <section class="prices-section" id="prices">
+        <h2 class="section-title reveal">PRICE LIST</h2>
+        <p class="section-subtitle reveal">باقات وخدمات التصميم الاحترافية</p>
+
+        <div class="pricing-container">
+
+            <!-- 1. قسم السوشيال ميديا -->
+            <div class="category-card reveal">
+                <div class="category-header">
+                    <i class="fa-solid fa-phone-laptop category-icon"></i>
+                    <h3>SOCIAL MEDIA DESIGN</h3>
+                </div>
+                <ul class="services-list">
+                    <li>
+                        <span class="service-name">Social Post (تصميم بوست)</span>
+                        <span class="service-price">150 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Social Post', '150 EGP')">اطلب</button>
+                    </li>
+                    <li>
+                        <span class="service-name">Story Design (تصميم ستوري)</span>
+                        <span class="service-price">100 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Story Design', '100 EGP')">اطلب</button>
+                    </li>
+                    <li>
+                        <span class="service-name">Carousel Post (بوست ألبومي)</span>
+                        <span class="service-price">500 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Carousel Post', '500 EGP')">اطلب</button>
+                    </li>
+                </ul>
+                
+                <!-- الباقات الشهرية داخل السوشيال ميديا -->
+                <div class="sub-category-title">MONTHLY PACKAGES</div>
+                <ul class="services-list">
+                    <li class="package-li">
+                        <span class="service-name"><i class="fa-solid fa-box"></i> باقة 10 تصميمات</span>
+                        <span class="service-price">1,500 EGP</span>
+                        <button class="order-inline-btn premium" onclick="openPopup('باقة السوشيال ميديا الشهرية (10 بوستات)', '1500 EGP')">حجز</button>
+                    </li>
+                    <li class="package-li">
+                        <span class="service-name"><i class="fa-solid fa-box-open"></i> باقة 15 تصميم</span>
+                        <span class="service-price">2,500 EGP</span>
+                        <button class="order-inline-btn premium" onclick="openPopup('باقة السوشيال ميديا الشهرية (15 بوست)', '2500 EGP')">حجز</button>
+                    </li>
+                    <li class="package-li">
+                        <span class="service-name"><i class="fa-solid fa-cubes"></i> باقة 30 تصميم</span>
+                        <span class="service-price">5,000 EGP</span>
+                        <button class="order-inline-btn premium" onclick="openPopup('باقة السوشيال ميديا الشهرية (30 بوست)', '5000 EGP')">حجز</button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 2. قسم الهوية التجارية -->
+            <div class="category-card reveal">
+                <div class="category-header">
+                    <i class="fa-solid fa-bezier-curve category-icon"></i>
+                    <h3>BRANDING</h3>
+                </div>
+                <ul class="services-list">
+                    <li>
+                        <span class="service-name">Logo Design (تصميم شعار)</span>
+                        <span class="service-price">1,500 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Logo Design', '1500 EGP')">اطلب</button>
+                    </li>
+                    <li>
+                        <span class="service-name">Visual Identity (هوية بصرية كاملة)</span>
+                        <span class="service-price">4,000 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Visual Identity (الهوية البصرية)', '4000 EGP')">اطلب</button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 3. قسم المطبوعات -->
+            <div class="category-card reveal">
+                <div class="category-header">
+                    <i class="fa-solid fa-print category-icon"></i>
+                    <h3>PRINT DESIGN</h3>
+                </div>
+                <ul class="services-list">
+                    <li>
+                        <span class="service-name">Flyer / Menu (فلاير / منيو)</span>
+                        <span class="service-price">500 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Flyer / Menu', '500 EGP')">اطلب</button>
+                    </li>
+                    <li>
+                        <span class="service-name">Business Card (كارت شخصي)</span>
+                        <span class="service-price">300 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Business Card', '300 EGP')">اطلب</button>
+                    </li>
+                    <li>
+                        <span class="service-name">Banner Design (تصميم بنر)</span>
+                        <span class="service-price">700 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Banner Design', '700 EGP')">اطلب</button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 4. قسم التغليف -->
+            <div class="category-card reveal">
+                <div class="category-header">
+                    <i class="fa-solid fa-box-tissue category-icon"></i>
+                    <h3>PACKAGING DESIGN</h3>
+                </div>
+                <ul class="services-list">
+                    <li>
+                        <span class="service-name">Product Label (ملصق منتج)</span>
+                        <span class="service-price">800 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Product Label', '800 EGP')">اطلب</button>
+                    </li>
+                    <li>
+                        <span class="service-name">Packaging Design (تصميم العبوة)</span>
+                        <span class="service-price">1,500 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Packaging Design', '1500 EGP')">اطلب</button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 5. قسم الموشن جرافيك -->
+            <div class="category-card reveal">
+                <div class="category-header">
+                    <i class="fa-solid fa-clapperboard category-icon"></i>
+                    <h3>MOTION DESIGN</h3>
+                </div>
+                <ul class="services-list">
+                    <li>
+                        <span class="service-name">Motion Post (فيديو موشن)</span>
+                        <span class="service-price">700 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Motion Post', '700 EGP')">اطلب</button>
+                    </li>
+                    <li>
+                        <span class="service-name">Reels Design (تصميم ريلز/تيك توك)</span>
+                        <span class="service-price">1,500 EGP</span>
+                        <button class="order-inline-btn" onclick="openPopup('Reels Design', '1500 EGP')">اطلب</button>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= قسم أعمالنا الفخم (Portfolio) ================= -->
+    <section class="portfolio-section" id="portfolio">
+        <!-- ================= قسم من نحن الفخم (About Us) ================= -->
+    <section class="about-section" id="about">
+        <div class="about-container">
+            
+            <!-- الجانب الأيمن: النص التعريفي -->
+            <div class="about-content reveal">
+                <span class="about-subtitle">من نحن</span>
+                <h2 class="about-title">شغف بالإبداع.. والتزام بالتميز</h2>
+                <div class="gold-line-left"></div>
+                <p class="about-text">
+                    مرحباً بك، أنا <strong>علاء سعيد (Alaa Saed)</strong>، مصمم جرافيك متخصص في بناء الهويات البصرية المتكاملة وتصميمات السوشيال ميديا الفاخرة. لا أقدم مجرد تصاميم عادية، بل أعمل على تحويل الأفكار والطموحات إلى واقع مرئي ينبض بالاحترافية والفخامة ليساعد عملك على النمو والتميز في سوق العمل.
+                </p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-gem"></i>
+                        <span>جودة ملكية فاخرة</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <span>التزام تام بالمواعيد</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الجانب الأيسر: الصورة الواحدة المميزة -->
+            <div class="about-image-box reveal">
+                <div class="image-border-back"></div>
                 <img src="images/photo11.jpg.jpeg" alt="Alaa Saed - About Image" class="about-main-image">
             </div>
 
